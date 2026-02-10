@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sethosa Energy - Reliable energy solutions for businesses across South Africa">
+    <title>Sethosa Energy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #005f99;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            text-align: center;
+            background-color: #003f6c;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .section {
+            padding: 40px 20px;
+            margin: 20px 0;
+        }
+        .section h2 {
+            text-align: center;
+            color: #005f99;
+        }
+        .services, .values {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .service, .value {
+            width: 30%;
+            padding: 10px;
+            background-color: #fff;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        footer {
+            background-color: #003f6c;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        .cta-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #005f99;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        .cta-button:hover {
+            background-color: #004b7c;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sethosa Energy</h1>
+    <p>Your trusted partner for reliable energy solutions</p>
+</header>
+
+<nav>
+    <a href="#about">About Us</a>
+    <a href="#ceo-message">CEO's Message</a>
+    <a href="#services">Our Services</a>
+    <a href="#how-we-work">How We Work</a>
+    <a href="#contact">Contact Us</a>
+</nav>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>SETHOSA ENERGY (Pty) Ltd is a dynamic South African energy solutions provider, specializing in the supply and delivery of high-quality petroleum and energy products. Our product range includes diesel, petrol, paraffin, Jet A1 fuel, LP gas, oils, and lubricants, serving commercial, industrial, and institutional clients nationwide.</p>
+</section>
+
+<section id="ceo-message" class="section">
+    <h2>A Message from Our CEO, Thabo Sethosa</h2>
+    <p>"At Sethosa Energy, our goal has always been to build a company that clients can trust, delivering not only superior products but also efficiency and peace of mind. With over a decade of experience in commercial and wealth banking, I ensure that our operations are guided by strong governance and customer-focused service."</p>
+    <p>- Thabo Sethosa, Founder & CEO</p>
+</section>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service">
+            <h3>Diesel</h3>
+            <p>High-quality diesel for commercial, industrial, and institutional clients.</p>
+        </div>
+        <div class="service">
+            <h3>Petrol</h3>
+            <p>Reliable petrol supply for a variety of business needs.</p>
+        </div>
+        <div class="service">
+            <h3>Jet A1 Fuel</h3>
+            <p>Top-grade Jet A1 fuel for aviation industries.</p>
+        </div>
+    </div>
+    <a href="#contact" class="cta-button">Request a Quote</a>
+</section>
+
+<section id="how-we-work" class="section">
+    <h2>How We Work</h2>
+    <p>At Sethosa Energy, we follow a client-focused and results-driven approach. We begin by understanding our clients’ specific energy needs, allowing us to offer tailored solutions that are efficient and cost-effective.</p>
+    <p>We ensure strict quality control across sourcing, handling, and delivery. Through effective planning, transparent communication, and timely execution, we deliver energy solutions that support business continuity and simplify operations.</p>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>If you'd like to work with us, please reach out to:</p>
+    <p>Email: Theesethosa@gmail.com</p>
+    <p>Phone: +27766539303</p>
+    <p>Address: 211 Reir Street, Kwaggasrand, Pretoria, South Africa</p>
+    <a href="mailto:Theesethosa@gmail.com" class="cta-button">Get in Touch</a>
+</section>
+
+<footer>
+    <p>&copy; 2026 Sethosa Energy. All rights reserved.</p>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sethosa Energy - Reliable energy solutions for businesses across South Africa">
+    <title>Sethosa Energy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #005f99;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            text-align: center;
+            background-color: #003f6c;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .section {
+            padding: 40px 20px;
+            margin: 20px 0;
+        }
+        .section h2 {
+            text-align: center;
+            color: #005f99;
+        }
+        .services, .values {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .service, .value {
+            width: 30%;
+            padding: 10px;
+            background-color: #fff;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        footer {
+            background-color: #003f6c;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        .cta-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #005f99;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        .cta-button:hover {
+            background-color: #004b7c;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sethosa Energy</h1>
+    <p>Your trusted partner for reliable energy solutions</p>
+</header>
+
+<nav>
+    <a href="#about">About Us</a>
+    <a href="#ceo-message">CEO's Message</a>
+    <a href="#services">Our Services</a>
+    <a href="#how-we-work">How We Work</a>
+    <a href="#contact">Contact Us</a>
+</nav>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>SETHOSA ENERGY (Pty) Ltd is a dynamic South African energy solutions provider, specializing in the supply and delivery of high-quality petroleum and energy products. Our product range includes diesel, petrol, paraffin, Jet A1 fuel, LP gas, oils, and lubricants, serving commercial, industrial, and institutional clients nationwide.</p>
+</section>
+
+<section id="ceo-message" class="section">
+    <h2>A Message from Our CEO, Thabo Sethosa</h2>
+    <p>"At Sethosa Energy, our goal has always been to build a company that clients can trust, delivering not only superior products but also efficiency and peace of mind. With over a decade of experience in commercial and wealth banking, I ensure that our operations are guided by strong governance and customer-focused service."</p>
+    <p>- Thabo Sethosa, Founder & CEO</p>
+</section>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service">
+            <h3>Diesel</h3>
+            <p>High-quality diesel for commercial, industrial, and institutional clients.</p>
+        </div>
+        <div class="service">
+            <h3>Petrol</h3>
+            <p>Reliable petrol supply for a variety of business needs.</p>
+        </div>
+        <div class="service">
+            <h3>Jet A1 Fuel</h3>
+            <p>Top-grade Jet A1 fuel for aviation industries.</p>
+        </div>
+    </div>
+    <a href="#contact" class="cta-button">Request a Quote</a>
+</section>
+
+<section id="how-we-work" class="section">
+    <h2>How We Work</h2>
+    <p>At Sethosa Energy, we follow a client-focused and results-driven approach. We begin by understanding our clients’ specific energy needs, allowing us to offer tailored solutions that are efficient and cost-effective.</p>
+    <p>We ensure strict quality control across sourcing, handling, and delivery. Through effective planning, transparent communication, and timely execution, we deliver energy solutions that support business continuity and simplify operations.</p>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>If you'd like to work with us, please reach out to:</p>
+    <p>Email: Theesethosa@gmail.com</p>
+    <p>Phone: +27766539303</p>
+    <p>Address: 211 Reir Street, Kwaggasrand, Pretoria, South Africa</p>
+    <a href="mailto:Theesethosa@gmail.com" class="cta-button">Get in Touch</a>
+</section>
+
+<footer>
+    <p>&copy; 2026 Sethosa Energy. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
